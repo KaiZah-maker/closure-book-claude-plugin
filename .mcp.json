@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "the-closure-book": {
+      "type": "http",
+      "url": "https://gestaltclosure.com/mcp/"
+    }
+  }
+}

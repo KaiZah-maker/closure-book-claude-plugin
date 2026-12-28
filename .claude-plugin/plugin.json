@@ -1,0 +1,12 @@
+{
+  "name": "the-closure-book",
+  "displayName": "The Closure Book",
+  "version": "1.0.0",
+  "description": "Answer gentle questions about someone you lost, a breakup or a pet, and read the first part of a short book written only from your own words.",
+  "author": {
+    "name": "Alex Zah",
+    "url": "https://gestaltclosure.com"
+  },
+  "homepage": "https://gestaltclosure.com",
+  "license": "MIT"
+}
