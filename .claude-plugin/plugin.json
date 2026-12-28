@@ -9,5 +9,16 @@
   },
   "homepage": "https://gestaltclosure.com",
   "license": "MIT",
-  "privacyPolicyUrl": "https://gestaltclosure.com/legal/privacy/"
+  "privacyPolicyUrl": "https://gestaltclosure.com/legal/privacy/",
+  "supportUrl": "https://gestaltclosure.com/contact/",
+  "documentationUrl": "https://gestaltclosure.com/mcp/docs/",
+  "termsOfServiceUrl": "https://gestaltclosure.com/legal/terms/",
+  "repository": "https://github.com/KaiZah-maker/closure-book-claude-plugin",
+  "keywords": [
+    "grief",
+    "loss",
+    "breakup",
+    "writing",
+    "letter"
+  ]
 }
