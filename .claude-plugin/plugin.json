@@ -8,5 +8,6 @@
     "url": "https://gestaltclosure.com"
   },
   "homepage": "https://gestaltclosure.com",
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://gestaltclosure.com/legal/privacy/"
 }
